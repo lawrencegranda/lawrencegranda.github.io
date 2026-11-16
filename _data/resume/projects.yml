@@ -96,7 +96,7 @@
     - "Built a custom dataflow infrastructure utilizing Google AppScript, Google Sheets, and Google Forms, replacing an outsourced service"
     - "Processed over 4,100 data entries annually, and the transition to an in-house system resulted in savings of over $350 per year in fees"
   links:
-    demo: "https://dev.lawrencegranda.com/twhssnhs"
+    repository: "https://github.com/lawrencegranda/leaderboard"
 
 - name: "Function Analyzer"
   description: "Implemented Bisection and Newton's methods to find real roots of functions, providing a tool for solving quantitative problems"
