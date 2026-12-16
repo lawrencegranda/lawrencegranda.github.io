@@ -9,7 +9,7 @@
     - "MCP"
   highlights:
     - "Built the Chrome capture extension and the grounded Ask pipeline: saved versions, deadline and conflict detection, and answers that cite the exact saved passage or return nothing rather than guess"
-    - "Shipped a nine-tool read-only MCP server so an external agent can query the library; 1,056 automated tests pass across 88 files on a five-person team"
+    - "Co-built the nine-tool read-only MCP server, owning the protocol handler and tool definitions, so an external agent can query the library; 1,056 automated tests pass across 88 files on a five-person team"
   links:
     repository: "https://github.com/lawrencegranda/INFO-5940-project"
 
