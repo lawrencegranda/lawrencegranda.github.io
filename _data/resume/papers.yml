@@ -25,15 +25,6 @@
   file: "/assets/papers/cs4813-quantum-knapsack.pdf"
   note: "Course report. The source and code are not public."
 
-- title: "Beyond Viterbi: A Maximum Expected Accuracy Approach to Pairwise Alignment"
-  label: "Computational biology"
-  authors: "With Joyce Shen, Soham Goswami, and Joshua Ochalek"
-  course: "CS 4775: Computational Genetics and Genomics, Cornell University"
-  period: "November 2025"
-  summary: "Standard RNA alignment picks the single most likely alignment and throws away everything the model was unsure about. This paper reimplements a pairwise hidden Markov model and swaps that rule for one that maximises expected accuracy, then compares four ways of weighting the probabilities. Across 547 benchmarks the new rule beats the standard one on both F1 and column identity, and one tuning parameter gives clean control over the trade-off between sensitivity and precision."
-  file: "/assets/papers/cs4775-beyond-viterbi.pdf"
-  note: "Course project report. The code and data are not public here."
-
 - title: "Characterizing Network Structures that Enable the Windfall of Malice"
   label: "Game theory"
   authors: "With Joyce Shen"
@@ -51,3 +42,12 @@
   summary: "Do language models actually separate the different meanings of a word like bank or pitch, and where inside the model does that happen? Extracting embeddings for four ambiguous words from BERT and DistilBERT and clustering them, this project finds the meanings form distinct groups in the middle and upper layers, well above a random baseline. The separation holds rather than fading in the final layer, as the second hypothesis expected."
   file: "/assets/papers/bionb3500-transformer-embeddings.pdf"
   note: "Short course report. The code is not public."
+
+- title: "Beyond Viterbi: A Maximum Expected Accuracy Approach to Pairwise Alignment"
+  label: "Computational biology"
+  authors: "With Joyce Shen, Soham Goswami, and Joshua Ochalek"
+  course: "CS 4775: Computational Genetics and Genomics, Cornell University"
+  period: "November 2025"
+  summary: "Standard RNA alignment picks the single most likely alignment and throws away everything the model was unsure about. This paper reimplements a pairwise hidden Markov model and swaps that rule for one that maximises expected accuracy, then compares four ways of weighting the probabilities. Across 547 benchmarks the new rule beats the standard one on both F1 and column identity, and one tuning parameter gives clean control over the trade-off between sensitivity and precision."
+  file: "/assets/papers/cs4775-beyond-viterbi.pdf"
+  note: "Course project report. The code and data are not public here."
