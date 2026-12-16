@@ -6,6 +6,7 @@ order: 2
 
 <link rel="stylesheet" href="/assets/css/base.css" />
 <link rel="stylesheet" href="/assets/css/about.css" />
+<link rel="stylesheet" href="/assets/css/papers.css" />
 <script src="/assets/js/about.js" defer></script>
 
 <div class="about-tabs">
@@ -27,6 +28,10 @@ order: 2
             <button class="tab-button" data-tab="projects">
                 <i class="fas fa-code-branch"></i>
                 Projects
+            </button>
+            <button class="tab-button" data-tab="papers">
+                <i class="fas fa-file-alt"></i>
+                Papers
             </button>
             <button class="tab-button" data-tab="skills">
                 <i class="fas fa-tools"></i>
@@ -52,6 +57,7 @@ order: 2
         <button class="tab-button active" data-tab="education">Education</button>
         <button class="tab-button" data-tab="experience">Experience</button>
         <button class="tab-button" data-tab="projects">Projects</button>
+        <button class="tab-button" data-tab="papers">Papers</button>
         <button class="tab-button" data-tab="skills">Skills</button>
         <button class="tab-button" data-tab="certifications">Certificates</button>
         <button class="tab-button" data-tab="volunteer">Volunteer</button>
@@ -244,6 +250,39 @@ order: 2
                         </a>
                         {% endif %}
                     </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- ==================== PAPERS TAB ==================== -->
+        <div id="papers" class="tab-content">
+            <h2>
+                <i class="fas fa-file-alt"></i>
+                Papers
+            </h2>
+            {% for paper in site.data.resume.papers %}
+            <div class="paper-card animate-on-scroll">
+                {% if paper.label %}
+                <span class="paper-label">{{ paper.label }}</span>
+                {% endif %}
+                <h3>{{ paper.title }}</h3>
+                <p class="paper-meta">{{ paper.authors }}</p>
+                <p class="paper-meta">{{ paper.course }}</p>
+                {% if paper.period %}
+                <p class="paper-meta">{{ paper.period }}</p>
+                {% endif %}
+
+                <p class="paper-summary">{{ paper.summary }}</p>
+
+                <div class="paper-actions">
+                    <a href="{{ paper.file }}" target="_blank" rel="noopener">
+                        <i class="fas fa-file-pdf"></i>
+                        Read the PDF
+                    </a>
+                    {% if paper.note %}
+                    <span class="paper-note">{{ paper.note }}</span>
                     {% endif %}
                 </div>
             </div>
