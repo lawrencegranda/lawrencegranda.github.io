@@ -281,13 +281,10 @@ order: 2
                         <i class="fas fa-file-pdf"></i>
                         Read the PDF
                     </a>
+                    {% if paper.note %}
+                    <span class="paper-note">{{ paper.note }}</span>
+                    {% endif %}
                 </div>
-
-                <iframe class="paper-embed" src="{{ paper.file }}#navpanes=0&amp;view=FitH" title="{{ paper.title }}" loading="lazy"></iframe>
-
-                {% if paper.note %}
-                <p class="paper-note">{{ paper.note }}</p>
-                {% endif %}
             </div>
             {% endfor %}
         </div>
