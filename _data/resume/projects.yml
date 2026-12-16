@@ -1,3 +1,18 @@
+- name: "Course Copilot -- Local-First AI Coursework Knowledge Library"
+  description: "Group project for Cornell INFO 5940 (AI chatbots, RAG, and AI agents). A private, local-first workspace that captures course pages and files once, then answers questions about them with cited evidence"
+  period: "Nov 2026 - Dec 2026"
+  technologies:
+    - "TypeScript"
+    - "React"
+    - "SQLite FTS5"
+    - "Ollama"
+    - "MCP"
+  highlights:
+    - "Built the Chrome capture extension and the grounded Ask pipeline: saved versions, deadline and conflict detection, and answers that cite the exact saved passage or return nothing rather than guess"
+    - "Shipped a nine-tool read-only MCP server so an external agent can query the library; 1,056 automated tests pass across 88 files on a five-person team"
+  links:
+    repository: "https://github.com/lawrencegranda/INFO-5940-project"
+
 - name: "Buzz -- Campus Brand & Org Marketplace"
   description: "Built a full-stack campus marketplace connecting brands with student orgs for campaign drops, applications, and Instagram tracking"
   period: "May 2026 - Present"
