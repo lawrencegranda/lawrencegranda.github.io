@@ -1,4 +1,4 @@
-- name: "Course Copilot -- Local-First AI Coursework Knowledge Library"
+- name: "Course Copilot -- AI Coursework Knowledge Library"
   description: "Group project for Cornell INFO 5940 (AI chatbots, RAG, and AI agents). A private, local-first workspace that captures course pages and files once, then answers questions about them with cited evidence"
   period: "Nov 2026 - Dec 2026"
   technologies:
