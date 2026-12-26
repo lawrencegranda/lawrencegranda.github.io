@@ -1,3 +1,17 @@
+- name: "Photo Places Map"
+  description: "An open-source tool that turns Apple Photos location metadata into an interactive map of cities."
+  period: "Dec 2026"
+  technologies:
+    - "Python"
+    - "JavaScript"
+    - "Leaflet"
+  highlights:
+    - "Reads library metadata on the Mac and looks up city centers offline, without exporting photos."
+    - "Replays when cities first appear on a timeline. The public demo uses fictional dates and photo counts."
+  links:
+    demo: "https://www.lawrencegranda.com/photo-places-map/"
+    repository: "https://github.com/lawrencegranda/photo-places-map"
+
 - name: "Course Copilot -- AI Coursework Knowledge Library"
   description: "Group project for Cornell INFO 5940 (AI chatbots, RAG, and AI agents). A private, local-first workspace that captures course pages and files once, then answers questions about them with cited evidence"
   period: "Nov 2026 - Dec 2026"
