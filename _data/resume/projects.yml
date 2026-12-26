@@ -1,16 +1,16 @@
-- name: "Photo Places Map"
-  description: "An open-source tool that turns Apple Photos location metadata into an interactive map of cities."
-  period: "Dec 2026"
+- name: "Buzz -- Campus Brand & Org Marketplace"
+  description: "Built a full-stack campus marketplace connecting brands with student orgs for campaign drops, applications, and Instagram tracking"
+  period: "May 2026 - Present"
   technologies:
-    - "Python"
-    - "JavaScript"
-    - "Leaflet"
+    - "React"
+    - "TypeScript"
+    - "FastAPI"
+    - "Postgres"
   highlights:
-    - "Reads library metadata on the Mac and looks up city centers offline, without exporting photos."
-    - "Replays when cities first appear on a timeline. The public demo uses fictional dates and photo counts."
+    - "Implemented JWT auth with Instagram OAuth, role-gated org/brand/admin portals, and admin impersonation on Postgres API"
+    - "Led ~65% of commits across a ~60k LOC React/TS + FastAPI monorepo with OpenAPI-typed clients, Alembic migrations & email"
   links:
-    demo: "https://www.lawrencegranda.com/photo-places-map/"
-    repository: "https://github.com/lawrencegranda/photo-places-map"
+    demo: "https://www.bringthebuzzover.com/"
 
 - name: "Course Copilot -- AI Coursework Knowledge Library"
   description: "Group project for Cornell INFO 5940 (AI chatbots, RAG, and AI agents). A private, local-first workspace that captures course pages and files once, then answers questions about them with cited evidence"
@@ -27,19 +27,19 @@
   links:
     repository: "https://github.com/lawrencegranda/INFO-5940-project"
 
-- name: "Buzz -- Campus Brand & Org Marketplace"
-  description: "Built a full-stack campus marketplace connecting brands with student orgs for campaign drops, applications, and Instagram tracking"
-  period: "May 2026 - Present"
+- name: "Photo Places Map"
+  description: "An open-source tool that turns Apple Photos location metadata into an interactive map of cities."
+  period: "Dec 2026"
   technologies:
-    - "React"
-    - "TypeScript"
-    - "FastAPI"
-    - "Postgres"
+    - "Python"
+    - "JavaScript"
+    - "Leaflet"
   highlights:
-    - "Implemented JWT auth with Instagram OAuth, role-gated org/brand/admin portals, and admin impersonation on Postgres API"
-    - "Led ~65% of commits across a ~60k LOC React/TS + FastAPI monorepo with OpenAPI-typed clients, Alembic migrations & email"
+    - "Reads library metadata on the Mac and looks up city centers offline, without exporting photos."
+    - "Replays when cities first appear on a timeline. The public demo uses fictional dates and photo counts."
   links:
-    demo: "https://www.bringthebuzzover.com/"
+    demo: "https://www.lawrencegranda.com/photo-places-map/"
+    repository: "https://github.com/lawrencegranda/photo-places-map"
 
 - name: "Fyndz -- Thrift Store Discovery & Reservation App"
   description: "Designed in Figma with a team of 4 and built full-stack with React Native/TypeScript and Firebase. Deployed on Expo and AppStore"
